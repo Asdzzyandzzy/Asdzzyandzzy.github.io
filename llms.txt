@@ -5,7 +5,7 @@
 This GitHub Pages profile and ziyangzhou.me describe the same person. The public pages welcome crawling and indexing. This file is a concise navigation aid; the linked pages contain the full context.
 
 ## Profile and work
-
+- [UBC Faculty of Science International Student Scholarship](https://asdzzyandzzy.github.io/#scholarship) · CAD 8,000 · 2026 Winter Session
 - [GitHub Pages profile](https://asdzzyandzzy.github.io/): English and Chinese biography, machine-learning focus, selected project and internships.
 - [Full portfolio](https://ziyangzhou.me/): Project case studies, education, experience and contact information.
 - [Machine-learning focus](https://asdzzyandzzy.github.io/#focus): Feature engineering, tree-based ensembles, forecasting and model validation; Python, Scikit-learn and LightGBM.
@@ -19,4 +19,4 @@ This GitHub Pages profile and ziyangzhou.me describe the same person. The public
 - [LinkedIn](https://www.linkedin.com/in/ziyang-zhou-a9a16a391/): Professional profile.
 - [XML sitemap](https://asdzzyandzzy.github.io/sitemap.xml): Canonical page URL and modification date.
 
-Profile last substantively updated: 2026-10-06. These pages are self-authored personal materials, not independent verification or statements on behalf of UBC or the listed companies.
+Profile last updated on December 18, 2026. These pages describe my education, internships and projects in my own words.
